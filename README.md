@@ -64,6 +64,7 @@ Lab personnel pour me former au métier de **Technicien Support IT N1/N2** : un 
 | Tailles de VM indisponibles en France Central | Restriction sur les abonnements d'essai | Changement de région |
 | Région West Europe refusée | Région fermée aux nouveaux clients | Déploiement en Sweden Central |
 | Port RDP ouvert à tout | Règle par défaut d'Azure | Accès limité à mon adresse IP (moindre privilège) |
+| Connexion RDP impossible, erreur **0x704** | Erreur réseau : la VM était arrêtée dans Azure | Vérification de la cause la plus simple d'abord (état de la VM), puis démarrage depuis le portail |
 
 ## 💡 Ce que j'apprends
 
