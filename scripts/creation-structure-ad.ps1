@@ -63,7 +63,7 @@ foreach ($u in $users) {
     $grp   = "GRP_" + ($u[2] -replace ' ','_')
 
     if (-not (Get-ADUser -Filter "SamAccountName -eq '$login'" -ErrorAction SilentlyContinue)) {
-        New-ADUser -Name "$($u[0]) $($u[1])" -GivenName $u[0] -Surname $u[1] `
+        New-ADUser -Name "$($u[0]) $($u[1])" -DisplayName "$($u[0]) $($u[1])" -GivenName $u[0] -Surname $u[1] `
             -SamAccountName $login -UserPrincipalName "$login@lab.local" `
             -Title $u[3] -Department $u[2] -Company "VELKOR VENDING" `
             -Path "OU=$($u[2]),OU=Utilisateurs,$ent" -AccountPassword $mdp `
