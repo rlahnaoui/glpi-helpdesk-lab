@@ -47,13 +47,13 @@ Lab personnel pour me former au métier de **Technicien Support IT N1/N2** : un 
 
 | # | Étape | Statut |
 |---|---|---|
-| 01 | [Lab local : VM Windows 11 et Ubuntu sous UTM](docs/01-lab-local-utm.md) | ✅ Terminé |
-| 02 | [Serveur Windows Server 2025 sur Azure + sécurisation RDP](docs/02-serveur-azure.md) | ✅ Terminé |
-| 03 | [Installation d'Active Directory et création du domaine](docs/03-active-directory.md) | ⏳ En cours |
-| 04 | [VPN et intégration du poste client au domaine](docs/04-vpn-poste-client.md) | 🔜 À venir |
-| 05 | [Utilisateurs, groupes, OU et GPO](docs/05-utilisateurs-gpo.md) | 🔜 À venir |
-| 06 | [Installation de GLPI et liaison avec l'AD](docs/06-glpi.md) | 🔜 À venir |
-| 07 | [Scénarios de tickets ITIL](docs/07-tickets.md) | 🔜 À venir |
+| 01 | [Lab local : VM Windows 11 et Ubuntu sous UTM](docs/01-lab-local-utm.md) | Terminé |
+| 02 | [Serveur Windows Server 2025 sur Azure + sécurisation RDP](docs/02-serveur-azure.md) | Terminé |
+| 03 | [Installation d'Active Directory et structure VELKOR VENDING](docs/03-active-directory.md) | Terminé |
+| 04 | [VPN Tailscale et intégration du poste client au domaine](docs/04-vpn-poste-client.md) | Terminé |
+| 05 | [GPO et partages réseau](docs/05-utilisateurs-gpo.md) | À venir |
+| 06 | [Installation de GLPI et liaison avec l'AD](docs/06-glpi.md) | À venir |
+| 07 | [Scénarios de tickets ITIL](docs/07-tickets.md) | À venir |
 
 ## Problèmes rencontrés et solutions
 
@@ -63,17 +63,17 @@ Lab personnel pour me former au métier de **Technicien Support IT N1/N2** : un 
 | Installation d'Ubuntu interrompue | Mémoire insuffisante pour l'installateur | Augmentation de la RAM de la VM puis réinstallation |
 | Tailles de VM indisponibles en France Central | Restriction sur les abonnements d'essai | Changement de région |
 | Région West Europe refusée | Région fermée aux nouveaux clients | Déploiement en Sweden Central |
-| Port RDP ouvert à tout | Règle par défaut d'Azure | Accès limité à mon adresse IP (moindre privilège) |
+| Port RDP ouvert à tout Internet | Règle par défaut d'Azure | Accès limité à mon adresse IP (moindre privilège) |
 | Connexion RDP impossible, erreur **0x704** | Erreur réseau : la VM était arrêtée dans Azure | Vérification de la cause la plus simple d'abord (état de la VM), puis démarrage depuis le portail |
 
-## 💡 Ce que j'apprends
+## Ce que j'apprends
 
-- Diagnostiquer une erreur, puis chercher une solution alternative
+- Diagnostiquer une erreur à partir de son message, puis chercher une solution alternative
 - Appliquer le principe du **moindre privilège** dès la mise en service d'un serveur
 - Maîtriser les coûts du cloud (taille adaptée, arrêt automatique)
 - Documenter clairement une procédure technique
 
 ---
 
-👤 **Rayane Lahnaoui**, futur Technicien Support IT N1/N2, en recherche d'alternance.
+ **Rayane Lahnaoui**, futur Technicien Support IT N1/N2, en recherche d'alternance.
 [LinkedIn](https://www.linkedin.com/in/rayane-lahnaoui/)
