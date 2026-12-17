@@ -52,7 +52,7 @@ Lab personnel pour me former au métier de **Technicien Support IT N1/N2** : un 
 | 03 | [Installation d'Active Directory et structure VELKOR VENDING](docs/03-active-directory.md) | Terminé |
 | 04 | [VPN Tailscale et intégration du poste client au domaine](docs/04-vpn-poste-client.md) | Terminé |
 | 05 | [Partages réseau et GPO de lecteurs](docs/05-utilisateurs-gpo.md) | Terminé |
-| 06 | [Installation de GLPI et liaison avec l'AD](docs/06-glpi.md) | À venir |
+| 06 | [Installation de GLPI et liaison avec l'AD](docs/06-glpi.md) | Terminé |
 | 07 | [Scénarios de tickets ITIL](docs/07-tickets.md) | À venir |
 
 ## Problèmes rencontrés et solutions
